@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aryan Yadav | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Aryan Yadav</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-toggle" aria-label="Toggle dark mode">Toggle Theme</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <img src="your-photo.jpg" alt="Portrait of Aryan" />
+      <p>
+        I am an aspiring web developer learning HTML, CSS, JavaScript, and Git.
+        This portfolio was built with help from Microsoft Copilot.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <article class="project">
+        <h3>Budget Tracker</h3>
+        <p>A simple budgeting app built with JavaScript and DOM manipulation.</p>
+        <button class="details-toggle">Show details</button>
+        <div class="project-details" hidden>
+          <ul>
+            <li>Tracks income and expenses</li>
+            <li>Uses localStorage to save data</li>
+            <li>Responsive layout for mobile and desktop</li>
+          </ul>
+        </div>
+      </article>
+      <!-- Add more projects here -->
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="contact-form">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <button type="submit">Send</button>
+      </form>
+      <p id="form-status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Aryan Yadav</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
